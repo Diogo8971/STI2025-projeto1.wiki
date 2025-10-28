@@ -2,7 +2,17 @@
 
 ## Tableas
 
+Numero | Nome | Codigo Postal | Morada
+-------|------|---------------|-------
+1234 | Anotnio | 8000 | Loulé
+
 ## Emoji
+
+:smile:
+
+:shit:
+
+:thumbsup:
 
 ## Listas de tarefas
 
