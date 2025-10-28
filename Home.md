@@ -48,4 +48,54 @@ listas ordenadas são criadas escrevendo um numero, seguido de um ponto final e 
 1. primeiro item
 2. CTeSP
     1. STI
-4. LESTI
+4.LESTI
+
+## Realce
+
+- **palavras a negrito** - rodear o texto a que quero com dois **
+
+- *italico* - rodear o texto com um *
+
+- ~~asurado~~ - rodear com dois ~~
+
+
+- ``monoespaço`` - rodear o texto com dois ``
+
+## Links
+
+Para criar links utiliza-se parentesis retos e parentesis curvos
+
+- [texto](link)
+- [Universidade do algarve](https://ualg.pt)
+
+Links de referencia
+
+
+- [Google home][Google]
+- [Githun][1]
+- [Markdown Guide]
+
+[Google]: https://google.com
+[1]: https://github.com
+[Markdown Guide]: https://
+
+## Imagens
+
+Imagens são como links, só com um ponto de exclamação no inicio
+
+![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+
+texto depois da imagem
+
+<hr>
+
+
+## Codigo
+
+Posso escrever codigo que vai aparecer na mesma linha usando 'print("ola")' como e este caso
+
+blocos de codigo
+
+```python
+n = input("Qual o numero?")
