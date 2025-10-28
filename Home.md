@@ -79,6 +79,11 @@ Links de referencia
 [1]: https://github.com
 [Markdown Guide]: https://
 
+
+https://github.com/Diogo8971/STI2025-projeto1/wiki#wiki-do-projeto-1
+
+[link para outra pagina](sintaxe-extendida)
+
 ## Imagens
 
 Imagens são como links, só com um ponto de exclamação no inicio
